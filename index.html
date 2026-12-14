@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El Rundun en vivo</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>🎙️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400;12..96,75..100,600;12..96,75..100,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Principal">
+    <a class="brand" href="#inicio"><span class="dot" aria-hidden="true"></span>El Rundun</a>
+    <ul>
+      <li><a href="#que-es">Qué es</a></li>
+      <li><a href="#secciones">Secciones</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a class="btn" href="https://www.youtube.com/results?search_query=El+Rundun+en+vivo" target="_blank" rel="noopener">Ver en YouTube</a>
+  </nav>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="wrap">
+      <p class="live"><span class="dot" aria-hidden="true"></span>En vivo por YouTube</p>
+      <h1 class="logo"><img src="assets/logo.jpg" width="980" height="550" alt="El Rundun en vivo"></h1>
+      <p class="lead">Streaming en vivo, federal y con onda.</p>
+      <div class="cta">
+        <a class="btn" href="https://www.youtube.com/results?search_query=El+Rundun+en+vivo" target="_blank" rel="noopener">Ver en YouTube</a>
+        <a class="btn ghost" href="#contacto">Hablar con el equipo</a>
+      </div>
+      <div class="mix" id="secciones">
+        <p id="mixlabel">Secciones del programa</p>
+        <div class="chips" role="group" aria-labelledby="mixlabel">
+          <a class="chip" style="--c:var(--teal)" href="#entrevistas">Entrevistas</a>
+          <a class="chip" style="--c:var(--gold)" href="#musica">Música</a>
+          <a class="chip" style="--c:var(--pink)" href="#humor">Humor</a>
+          <a class="chip" style="--c:var(--green)" href="#notas">Notas</a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap"><div class="wave" id="wave" aria-hidden="true"></div></div>
+  </section>
+
+  <section class="what paper" id="que-es">
+    <div class="wrap grid">
+      <div>
+        <h2>Un programa para conversar, reír y mostrar artistas.</h2>
+        <p class="big">Conecta con todo el país, en vivo y desde donde esté pasando.</p>
+      </div>
+      <div>
+        <ul class="topics" aria-label="Temas del programa">
+          <li>Folclore</li><li>Cultura</li><li>Música</li><li>Entrevistas</li><li>Humor</li><li>Actualidad</li>
+        </ul>
+        <p class="note">Rundun es un programa de streaming en vivo, federal y con onda. También se piensa para televisión y redes.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact paper" id="contacto">
+    <div class="wrap">
+      <h2>Si sos marca o artista, escribinos.</h2>
+      <p>Te pasamos el dossier comercial de televisión, streaming y redes.</p>
+      <a class="mail" href="mailto:elrundun@gmail.com">elrundun@gmail.com</a>
+      <div class="cta">
+        <a class="btn" href="mailto:elrundun@gmail.com?subject=Dossier%20comercial%20El%20Rundun">Pedir el dossier</a>
+        <button class="btn ghost" id="copy" type="button">Copiar el mail</button>
+        <a class="btn ghost" href="https://www.instagram.com/elrundunenvivo/" target="_blank" rel="noopener">Instagram @elrundunenvivo</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="views">
+  <section class="view" id="v-entrevistas" data-title="Entrevistas" style="--c:var(--teal)" hidden>
+    <div class="orb" aria-hidden="true"></div>
+    <div class="wrap">
+      <a class="back" href="#inicio">Volver al inicio</a>
+      <h1>Entrevistas</h1>
+      <div class="wave vwave" aria-hidden="true"></div>
+      <nav class="others" aria-label="Otras secciones">
+        <a class="chip" style="--c:var(--gold)" href="#musica">Música</a>
+        <a class="chip" style="--c:var(--pink)" href="#humor">Humor</a>
+        <a class="chip" style="--c:var(--green)" href="#notas">Notas</a>
+      </nav>
+    </div>
+  </section>
+  <section class="view" id="v-musica" data-title="Música" style="--c:var(--gold)" hidden>
+    <div class="orb" aria-hidden="true"></div>
+    <div class="wrap">
+      <a class="back" href="#inicio">Volver al inicio</a>
+      <h1>Música</h1>
+      <div class="wave vwave" aria-hidden="true"></div>
+      <nav class="others" aria-label="Otras secciones">
+        <a class="chip" style="--c:var(--teal)" href="#entrevistas">Entrevistas</a>
+        <a class="chip" style="--c:var(--pink)" href="#humor">Humor</a>
+        <a class="chip" style="--c:var(--green)" href="#notas">Notas</a>
+      </nav>
+    </div>
+  </section>
+  <section class="view" id="v-humor" data-title="Humor" style="--c:var(--pink)" hidden>
+    <div class="orb" aria-hidden="true"></div>
+    <div class="wrap">
+      <a class="back" href="#inicio">Volver al inicio</a>
+      <h1>Humor</h1>
+      <div class="wave vwave" aria-hidden="true"></div>
+      <nav class="others" aria-label="Otras secciones">
+        <a class="chip" style="--c:var(--teal)" href="#entrevistas">Entrevistas</a>
+        <a class="chip" style="--c:var(--gold)" href="#musica">Música</a>
+        <a class="chip" style="--c:var(--green)" href="#notas">Notas</a>
+      </nav>
+    </div>
+  </section>
+  <section class="view" id="v-notas" data-title="Notas" style="--c:var(--green)" hidden>
+    <div class="orb" aria-hidden="true"></div>
+    <div class="wrap">
+      <a class="back" href="#inicio">Volver al inicio</a>
+      <h1>Notas</h1>
+      <div class="wave vwave" aria-hidden="true"></div>
+      <nav class="others" aria-label="Otras secciones">
+        <a class="chip" style="--c:var(--teal)" href="#entrevistas">Entrevistas</a>
+        <a class="chip" style="--c:var(--gold)" href="#musica">Música</a>
+        <a class="chip" style="--c:var(--pink)" href="#humor">Humor</a>
+      </nav>
+    </div>
+  </section>
+</div>
+
+<footer class="wrap">El Rundun en vivo · elrundun@gmail.com · <a href="https://www.instagram.com/elrundunenvivo/" target="_blank" rel="noopener">@elrundunenvivo</a></footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
